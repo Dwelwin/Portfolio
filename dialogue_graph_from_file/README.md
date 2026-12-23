@@ -26,7 +26,7 @@ Now that we have pointers to all the branches, we once again go through the file
 
 Here's a screenshot from a test dialogue created from the file "marttiHash.txt"
 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/dialogue_graph_from_file/Example_dialogue.PNG "Command line doesn't like the letters Ä and Ö")
 
 
 
