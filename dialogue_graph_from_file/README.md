@@ -24,6 +24,17 @@ Now that we have pointers to all the branches, we once again go through the file
 
 
 
+Here's a screenshot from a test dialogue created from the file "marttiHash.txt"
+
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Command line doesn't like the letters Ä and Ö")
+
+
+
+How to run:
+1. Download this folder 
+2. Make sure you have some compiler installed, that can compile C++ files. This example uses GNU compiler
+3. Navigate to the folder using command line and run the command: g++ main.cpp dialogue_branch.cpp -o test.exe
+4. Run the test.exe file
 
 TODO:
 Change the order of line parts, so that the lines are as readable as possible.
