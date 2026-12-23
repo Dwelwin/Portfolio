@@ -10,5 +10,5 @@ Code snippets to be added.
 
 ## Example of the chatbot working
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_1.PNG "Helpful chatbot answering questions")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/ManseFoodie/Foodie_example.PNG "Helpful chatbot answering questions")
 
