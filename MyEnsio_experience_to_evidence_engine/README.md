@@ -9,7 +9,7 @@ The dashboard was made with React.
 Code snippets to be added.
 
 
-## Example of the chatbot working
+## Dashboard website for viewing the data
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/ManseFoodie/Foodie_example.PNG "Helpful chatbot answering questions")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/MyEnsio_experience_to_evidence_engine/Example_Ensio_Dashboard.PNG "Helpful chatbot answering questions")
 
