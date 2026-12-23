@@ -1,10 +1,5 @@
-# Portfolio
+# GUI Practise project
 
-Hello!
+This was a final school project on the latest programming course.
 
-In this repository I show some of my coding projects and code snippets I feel proud of.
-
-All code is written by me unless stated otherwise.
-
-
-All code is licensed under the terms of the MIT license.
+The task was to create a GUI for a flashcards program, we had done as a CLI program earlier in the course (NOTE. On that project we were given the classes and method declarations, so the architecture of the program is not my doing. Everything inside methods is)
