@@ -71,13 +71,15 @@ int main()
     int line_number = 0;
     for (string &l : dialogue_lines){
 
+        vector<string> sep_line = split(l, ';');
+
         //Capture the first lines key as the starting line for storing this graph later
         if (line_number == 0){
-            starting_line = split(l, ';')[0];
+            starting_line = sep_line[0];
         }
-        string box_text = split(l, ';')[1];
+        string box_text = sep_line[1];
         shared_ptr<Dialogue_branch> branch = make_shared<Dialogue_branch>(line_number,box_text);
-        dialogue[split(l, ';')[0]] = branch;
+        dialogue[sep_line[0]] = branch;
         line_number += 1;
     }
 
@@ -102,7 +104,7 @@ int main()
 
     //Dialogues are stored in map using their filename as key and the first branch as
     //payload
-    dialogues[filename] = dialogue["Martti1"];
+    dialogues[filename] = dialogue[starting_line];
 
 
     shared_ptr<Dialogue_branch> branch = dialogues[filename];
