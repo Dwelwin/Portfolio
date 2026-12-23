@@ -1,0 +1,21 @@
+PAKAN LISÄYS:
+pakan voi lisätä joko tiedostosta main menu dropdown valikosta (tai pikanäppäimellä ctr+d) tai
+syöttämällä ruudun alareunassa olevaan teksti laatikkoon muodossa pakanNimi kenttä1 kenttä2 jne.
+
+Pakkoja voi hallita oikealla reunalla olevasta listasta. Pakan voi joko avata tai poistaa.
+
+KORTTIEN NÄYTTÄMINEN:
+Valittuaan pakkansa tulee näkyviin valikko josta voi valita mitkä kentät piilotetaan ensimmäisen kerran
+kun kortti tulee näkyviin. Valittuaan haluamansa kentät voi painaa Study näppäintä, jolloin pakan ensimmäinen
+kortti tulee näkyviin. Jos pakassa ei ole vielä kortteja, tulee näkyviin tyhjä nollas kortti.
+
+KORTTIEN LISÄYS JA POISTO
+Pakkaan voi lisätä kortteja syöttämällä kenttiä vastaama lukumäärä sanoja välilyönnillä erotettuina kortin tekstilaatikkoon,
+ja sitten painamalla Add näppäintä. Korttien lukumäärä kasvaa yhdellä jos lisäys on onnistunut.
+Esillä olevan kortin voi poistaa Del näppäimellä.
+
+OPISKELU:
+Kortteja voi selata vasemmalle ja oikealle osoittavien nuolipainikkeiden avulla. Piilotetut kentät saa näkyviin Show näppäimellä.
+
+POISTUMINEN
+Ohjelmasta pääsee pois joko Main Menusta tai pikanäppäimellä ctr+q
