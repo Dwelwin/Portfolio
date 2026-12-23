@@ -7,42 +7,42 @@ The task was to create a GUI for a flashcards program, we had done as a CLI prog
 Since compiling and running this project requires the QT library, I'll demo the program through pictures.
 
 
-## Step 1
+## Starting view
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_1.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_1.PNG "Step 1")
 
-## Step 2
+## Adding a deck from a file
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_2.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_2.PNG "Step 2")
 
-## Step 3
+## Choosing which fields should stay hidden when you first see the card
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_3.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_3.PNG "Step 3")
 
-## Step 4
+## First card showing only the english word for the first day of the week
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_4.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_4.PNG "Step 4")
 
-## Step 5
+## Clicking show reveals the hidden fields
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_5.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_5.PNG "Step 5")
 
-## Step 6
+## You can Add cards to the selected deck by typing a word for each field in order from top to bottom separated by spaces
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_6.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_6.PNG "Step 6")
 
-## Step 7
+## Here we see the new weekday
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_7.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_7.PNG "Step 7")
 
-## Step 8
+## And the translations for that new weekday
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_8.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_8.PNG "Step 8")
 
-## Step 9
+## Clicking Del removes the current card from the deck
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_9.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_9.PNG "Step 9")
 
-## Step 10
+## On the bottom you can add new empty decks by typing the name of the deck followed by categories you want to include in the deck
 
-![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_10.PNG "Command line doesn't like the letters Ä and Ö")
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_10.PNG "Step 10")
