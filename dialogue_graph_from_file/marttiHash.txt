@@ -1,0 +1,9 @@
+Martti1;Terve!;Martti1.2_Mikä on nimesi?_1;Martti1.3_Ei täällä kauppaa olis?_0
+Martti1.2;Ai minä vai? nooo minähän ny oon Martti;Martti1.4_Outo nimi, Martti_-5;Martti1.5_Martti? Joka asuus saaressa? Jolla on komia Ahdinparta..._-1
+Martti1.3;Eihän täällä, ole ainakaan 20 vuoteen ollu;Martti1.6_No missä lähin sitten?_0;Martti1.7_Mistä täältä sitten ruokaa sais?_1
+Martti1.4;No mitä säkin tuut kysyy ja si auot päätäs
+Martti1.5;ja Nobel palkinto kaapissa kyllä kyllä
+Martti1.6;Taitaapi olla mantereella;Martti1.7_Mistä täältä sitten ruokaa sais?_1
+Martti1.7;Laittomasti tiskin alta, mistä muualtakaan;Martti1.8_Okei, näytä mitä sulta löytyy_5;Martti1.9_Pidä kuule tunkkis_-3
+Martti1.8;Hehheheheeheee, näin se Marttipoika rikastuu
+Martti1.9;Ja kurjaa päivää sinullekin si
