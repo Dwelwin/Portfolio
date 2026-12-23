@@ -42,3 +42,7 @@ Since compiling and running this project requires the QT library, I'll demo the 
 ## Step 9
 
 ![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_9.PNG "Command line doesn't like the letters Ä and Ö")
+
+## Step 10
+
+![alt text](https://github.com/Dwelwin/Portfolio/blob/main/GUI_practice_project/gui_example_10.PNG "Command line doesn't like the letters Ä and Ö")
