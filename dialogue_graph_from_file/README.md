@@ -1,11 +1,13 @@
-# dialogue_graph_from_file
+# Creating a dialogue graph from a file
 
 This project is a little proof of consept I started to fiddle around with for a game project I'm a part of. In the end I had to step away from implementing the system myself due to school and work, but I still think the core idea is solid enough to be displayed here.
 
-The motivating problem:
+## The motivating problem
 Firstly, our game is going to have so much dialogue, that implementing all of it by hand is not going to be feasible.
 Secondly, our writer is not a techical person. Any working solution will have to be simple enough for anyone to use.
 
+
+## The solution
 To address these constraints, I setteled on a two part solution. Store dialogues as graphs, and create separate GUI program to view and edit those graphs.
 This file is the first part and if I ever have spare time, I will practise the use of QT creators GUI library by creating the editing software.
 As it stands the program is completely usable for creating dialogue trees. It's just that the editing the tree manually can get a little confusing.
@@ -24,13 +26,13 @@ Now that we have pointers to all the branches, we once again go through the file
 
 
 
-Here's a screenshot from a test dialogue created from the file "marttiHash.txt"
+## Here's a screenshot from a test dialogue created from the file "marttiHash.txt"
 
 ![alt text](https://github.com/Dwelwin/Portfolio/blob/main/dialogue_graph_from_file/Example_dialogue.PNG "Command line doesn't like the letters Ä and Ö")
 
 
 
-How to run:
+## How to run
 1. Download this folder 
 2. Make sure you have some compiler installed, that can compile C++ files. This example uses GNU compiler
 3. Navigate to the folder using command line and run the command: g++ main.cpp dialogue_branch.cpp -o test.exe
